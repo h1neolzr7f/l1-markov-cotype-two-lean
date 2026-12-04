@@ -1,5 +1,7 @@
 # Metric Markov Cotype Two of $\ell_1$ — Complete Lean 4 Formalization & Sharpened Constants
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24811658.svg)](https://doi.org/10.5281/zenodo.24811658)
+
 A self-contained, zero-`sorry`, dual-kernel-verified (**Lean 4.34.1 + Rust `nanoda_bin`** via `comparator`) formalization of **Metric Markov Cotype Two of $\ell_1$** (resolving Mendel–Naor 2013 Question 1.15, based on `openai/math` October 2026), together with strict mathematical sharpenings and generalizations:
 
 | Result | Preprint (`openai/math`) | Verified in This Repository |
